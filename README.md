@@ -1,1 +1,1 @@
-# eKRÁTA Firka Ellenőrző localizations
+# eduKRÉTA Firka Ellenőrző localizations
