@@ -1,5 +1,0 @@
-files:
-  - source: app_hu.arb
-    translation: /app_%two_letters_code%.arb
-bundles:
-  - 3
